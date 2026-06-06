@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.CyberDunker" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#050510</item>
+        <item name="android:navigationBarColor">#050510</item>
+        <item name="android:windowBackground">#050510</item>
+    </style>
+</resources>
