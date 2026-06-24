@@ -1,0 +1,14 @@
+Cyber Dunker: Glitch Protocol is an idle clicker game set in a cyber-manga basketball universe.
+
+Tap the Dunk Ball to score Data Fame (DF) points, buy upgrades, and let your auto-hackers farm DF while you're away. When you've amassed enough, reboot your system to prestige — earning skill points to spend in a permanent skill tree that powers up every future run.
+
+FEATURES
+• Tap to score — critical hits and power shots for bonus DF
+• Auto-hacker passive income, runs even offline
+• Prestige system: reboot for permanent multipliers
+• Skill tree: 9 nodes across 3 tiers (click boost, auto boost, crit boost, prestige boost)
+• Manga-style floating text, onomatopoeia (DUNK!, SMASH!!, CRITICAL!!) and glitch animations
+• Cyber punk neon visual theme
+• Synthesized sound effects — no audio files bundled, zero bloat
+• No ads, no tracking, no internet connection required
+• 100% open source (Apache 2.0)

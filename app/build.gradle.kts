@@ -11,10 +11,17 @@ plugins {
 kotlin {
     androidTarget {
         compilations.all {
-            kotlinOptions { jvmTarget = "11" }
+            kotlinOptions {
+                jvmTarget = "11"
+                freeCompilerArgs += "-Xexpect-actual-classes"
+            }
         }
     }
-    jvm("desktop")
+    jvm("desktop") {
+        compilations.all {
+            kotlinOptions { freeCompilerArgs += "-Xexpect-actual-classes" }
+        }
+    }
 
     sourceSets {
         commonMain.dependencies {
@@ -54,7 +61,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.cyberdunker"
+        applicationId = "com.admiralbreakstudio.cyberdunker"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

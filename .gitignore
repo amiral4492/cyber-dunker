@@ -23,3 +23,6 @@ local.properties
 
 # Desktop distribution
 app/build/compose/
+
+# Claude Code
+.claude/

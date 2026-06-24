@@ -1,0 +1,30 @@
+# Ce fichier est un template à soumettre dans https://gitlab.com/fdroid/fdroiddata
+# Chemin cible : metadata/com.admiralbreakstudio.cyberdunker.yml
+# Voir : https://f-droid.org/docs/Submitting_to_F-Droid_Quick_Start_Guide/
+
+Categories:
+  - Games
+License: Apache-2.0
+AuthorName: Admiral Break Studio
+SourceCode: https://github.com/amiral4492/cyber-dunker
+IssueTracker: https://github.com/amiral4492/cyber-dunker/issues
+
+AutoName: Cyber Dunker Glitch Protocol
+
+# Description lue depuis fastlane/metadata/android/en-US/full_description.txt
+# (F-Droid pickup automatique si le fichier est présent dans le repo)
+
+RepoType: git
+Repo: https://github.com/amiral4492/cyber-dunker
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0.0
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1
