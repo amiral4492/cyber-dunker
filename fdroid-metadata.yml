@@ -9,7 +9,7 @@ AuthorName: Admiral Break Studio
 SourceCode: https://github.com/amiral4492/cyber-dunker
 IssueTracker: https://github.com/amiral4492/cyber-dunker/issues
 
-AutoName: Cyber Dunker Glitch Protocol
+AutoName: Cyber Dunker
 
 # Description lue depuis fastlane/metadata/android/en-US/full_description.txt
 # (F-Droid pickup automatique si le fichier est présent dans le repo)
@@ -23,6 +23,7 @@ Builds:
     commit: v1.0.0
     gradle:
       - yes
+    output: app/build/outputs/apk/release/app-release-unsigned.apk
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
