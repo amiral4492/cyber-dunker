@@ -91,7 +91,7 @@
 ### Publication
 | Fichier | Rôle |
 |---------|------|
-| `fdroid-metadata.yml` | Modèle de métadonnées F-Droid : nom Android, version, tag et chemin explicite de l'APK release |
+| `fdroid-metadata.yml` | Modèle F-Droid reproductible : version, tag, APK GitHub signé et sortie release non signée |
 
 ## Logique clé à retenir
 - **Seuil prestige** : `1_000_000 × 2.5^prestigeLevel` (dynamique, pas constant)
@@ -100,3 +100,4 @@
 - **Skills persistent** entre les reboots, upgrades sont reset
 - **Son** : PCM programmatique, aucun fichier audio, 22050 Hz mono 16-bit
 - **Taille fenêtre desktop** : 420 × 820 dp
+- **Convention release** : `versionName 1.2.3` ↔ tag `v1.2.3` ↔ asset signé `CyberDunker-1.2.3.apk`
