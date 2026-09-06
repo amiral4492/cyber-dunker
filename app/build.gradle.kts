@@ -64,8 +64,8 @@ android {
         applicationId = "com.admiralbreakstudio.cyberdunker"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -85,7 +85,7 @@ compose.desktop {
         nativeDistributions {
             targetFormats(TargetFormat.Deb, TargetFormat.Rpm)
             packageName = "CyberDunker"
-            packageVersion = "1.0.0"
+            packageVersion = "1.0.1"
         }
     }
 }

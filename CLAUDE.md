@@ -91,7 +91,8 @@
 ### Publication
 | Fichier | Rôle |
 |---------|------|
-| `fdroid-metadata.yml` | Modèle F-Droid reproductible : version, tag, APK GitHub signé et sortie release non signée |
+| `fdroid-metadata.yml` | Modèle F-Droid reproductible : module app, détection automatique de l'APK, tag et APK GitHub signé |
+| `fastlane/metadata/android/{en-US,fr-FR}/images/icon.png` | Icône catalogue PNG 512 × 512, export fidèle de l'icône Android |
 
 ## Logique clé à retenir
 - **Seuil prestige** : `1_000_000 × 2.5^prestigeLevel` (dynamique, pas constant)
@@ -101,3 +102,6 @@
 - **Son** : PCM programmatique, aucun fichier audio, 22050 Hz mono 16-bit
 - **Taille fenêtre desktop** : 420 × 820 dp
 - **Convention release** : `versionName 1.2.3` ↔ tag `v1.2.3` ↔ asset signé `CyberDunker-1.2.3.apk`
+- **Build release** : clone Git normal et propre, commit final avant compilation ; lancer Gradle depuis app.
+- **Signature** : même keystore, v2 uniquement et `--alignment-preserved true` avec apksigner 36.1.0.
+- **Validation release** : vérifier l'empreinte puis `apksigcopier compare --unsigned` avant publication.
